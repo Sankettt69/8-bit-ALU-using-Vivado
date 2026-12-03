@@ -31,9 +31,9 @@ The repository also includes the schematics, utilization, timing, and power repo
 | Component | Technology |
 |-----------|------------|
 | Hardware Description Language | Verilog HDL |
-| Design & Simulation Tool | Xilinx Vivado (`TODO: version`) |
+| Design & Simulation Tool | Xilinx Vivado |
 | Design Type | Combinational ALU with registered wrapper |
-| Target Device | `TODO: e.g. xc7a35tcpg236-1 (Basys 3)` |
+| Target Device | `AMD Xilinx Spartan-7 XC7S50 FPGA` |
 | Verification | Self-checking testbench, Vivado Simulator (XSim) |
 | Implementation Analysis | Vivado utilization, timing, and power reports |
 
