@@ -111,7 +111,7 @@ alu_normal_wrapper        (registered inputs/outputs, async reset)
 
 To run it: set `tb_alu_normal` as the simulation top, then **Flow Navigator → Simulation → Run Behavioral Simulation**. The PASS/FAIL log appears in the Tcl console.
 
-> **TODO:** Add a waveform screenshot, for example `![Simulation Waveform](Simulation_Waveform.png)`.
+
 
 ---
 
@@ -167,10 +167,10 @@ Power analysis provides an estimate of the power consumption of the implemented 
 
 | Metric | Value |
 |--------|-------|
-| LUTs used | `TODO` |
-| Registers used | `TODO` |
-| Worst Negative Slack (WNS) | `TODO` |
-| Total on-chip power | `TODO` |
+| LUTs used | `267` |
+| Registers used | `40` |
+| Worst Negative Slack (WNS) | `72.752 ns` |
+| Total on-chip power | `0.092W` |
 
 ---
 
