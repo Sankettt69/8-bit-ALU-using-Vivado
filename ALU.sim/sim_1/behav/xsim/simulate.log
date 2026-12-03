@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+=========== 8-bit Normal ALU Testbench ===========
+PASS |     ADD  | a=100 b= 50 | result=  150 | Z=0 C=0 V=1 Valid=1
+PASS | DD_carry | a=200 b=100 | result=   44 | Z=0 C=1 V=0 Valid=1
+PASS | ADD_zero | a=  0 b=  0 | result=    0 | Z=1 C=0 V=0 Valid=1
+PASS |     SUB  | a=100 b= 40 | result=   60 | Z=0 C=0 V=0 Valid=1
+PASS | B_borrow | a= 10 b= 20 | result=  246 | Z=0 C=1 V=0 Valid=1
+PASS |     MUL  | a= 12 b= 12 | result=  144 | Z=0 C=0 V=0 Valid=1
+PASS |  MUL_max | a=255 b=255 | result=65025 | Z=0 C=0 V=0 Valid=1
+PASS | MUL_zero | a=  0 b= 99 | result=    0 | Z=1 C=0 V=0 Valid=1
+PASS |     DIV  | a=100 b=  5 | result= 5120 | Z=0 C=0 V=0 Valid=1
+PASS |  DIV_rem | a=101 b=  5 | result= 5121 | Z=0 C=0 V=0 Valid=1
+PASS | DIV_rem2 | a=  7 b=  3 | result=  513 | Z=0 C=0 V=0 Valid=1
+PASS | DIV_zero | div-by-zero correctly flagged
+PASS |     AND  | a=240 b=170 | result=  160 | Z=0 C=0 V=0 Valid=1
+PASS |     OR   | a=240 b=170 | result=  250 | Z=0 C=0 V=0 Valid=1
+PASS |     XOR  | a=240 b=170 | result=   90 | Z=0 C=0 V=0 Valid=1
+PASS |     XNOR | a=240 b=170 | result=  165 | Z=0 C=0 V=0 Valid=1
+PASS |     NOT  | a=240 b=x | result=   15 | Z=0 C=0 V=0 Valid=1
+PASS |     NAND | a=240 b=170 | result=   95 | Z=0 C=0 V=0 Valid=1
+PASS |     NOR  | a=240 b=170 | result=    5 | Z=0 C=0 V=0 Valid=1
+PASS |     SHL  | a= 10 b=x | result=   20 | Z=0 C=0 V=0 Valid=1
+PASS |  SHL_msb | a=129 b=x | result=    2 | Z=0 C=1 V=0 Valid=1
+PASS |     SHR  | a= 10 b=x | result=    5 | Z=0 C=0 V=0 Valid=1
+PASS |  SHR_lsb | a=  1 b=x | result=    0 | Z=1 C=1 V=0 Valid=1
+PASS |     PASS | a=171 b=x | result=  171 | Z=0 C=0 V=0 Valid=1
+PASS | ZERO_FLAG | correctly set when result is 0
+===================================================
+$finish called at time : 250 ns : File "C:/Users/vit/ALU/ALU.srcs/sim_1/new/tb_alu_normal.v" Line 89

@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/vit/ALU/ALU.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/vit/ALU/ALU.srcs/sim_1/new/tb_alu_normal.v,1789989446,verilog,,,,tb_alu_normal,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/vit/ALU/ALU.srcs/sources_1/new/alu_normal.v,1789989391,verilog,,C:/Users/vit/ALU/ALU.srcs/sources_1/new/array_mult_8x8.v,,alu_normal,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/vit/ALU/ALU.srcs/sources_1/new/array_mult_8x8.v,1789989392,verilog,,C:/Users/vit/ALU/ALU.srcs/sources_1/new/restoring_div_8.v,,array_mult_8x8,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/vit/ALU/ALU.srcs/sources_1/new/restoring_div_8.v,1789989429,verilog,,C:/Users/vit/ALU/ALU.srcs/sim_1/new/tb_alu_normal.v,,restoring_div_8,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
